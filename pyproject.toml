@@ -9,16 +9,12 @@ requires-python = ">=3.8"
 dependencies = [
     'typing_extensions>=4.7.1',
 ]
-authors = [
-    {name = "Andrew C Scott", email = "imgurbot12@gmail.com"},
-]
+authors = [{name = "Andrew C Scott", email = "imgurbot12@gmail.com"}]
 description = "Highly configurable, dynamic, fast and easy command-line builder."
 readme = {file = "README.md", content-type = "text/markdown"}
-license = { file = 'LICENSE' }
 keywords = ["cli", "command", "commandline"]
 classifiers = [
     "Typing :: Typed",
-    "License :: OSI Approved :: MIT License",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
@@ -28,7 +24,9 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13"
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
 ]
 
 [project.urls]
