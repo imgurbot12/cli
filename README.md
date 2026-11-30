@@ -1,8 +1,9 @@
 ## cli
 
-[![forthebadge](https://forthebadge.com/images/badges/you-didnt-ask-for-this.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/made-with-python.svg)](https://forthebadge.com)
+[![PyPI version](https://img.shields.io/pypi/v/cli3?style=for-the-badge)](https://pypi.org/project/cli3/)
+[![Python versions](https://img.shields.io/pypi/pyversions/cli3?style=for-the-badge)](https://pypi.org/project/cli3/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://github.com/imgurbot12/cli/blob/master/LICENSE)
+[![Made with Love](https://img.shields.io/badge/built%20with-%E2%99%A5-orange?style=for-the-badge)](https://github.com/imgurbot12/cli3)
 
 A highly configurable, dynamic, fast, and easy solution to managing
 a command-line application. The goal is to make cli development as simple
